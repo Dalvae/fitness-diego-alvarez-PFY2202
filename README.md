@@ -1,5 +1,9 @@
 # Fitness
 
+![CI](https://github.com/Dalvae/fitness-diego-alvarez-PFY2202/actions/workflows/ci.yml/badge.svg)
+
+Publicada en https://dalvae.github.io/fitness-diego-alvarez-PFY2202/
+
 Sumativa 3 de Desarrollo Frontend II (PFY2202). Es una app en React para ver entrenamientos y armar un plan propio.
 
 La lista de entrenamientos viene de una API REST mock y el detalle (ejercicios, repeticiones y calorias) de una API GraphQL mock con Apollo. Las dos estan hechas con MSW en `src/mocks`.
